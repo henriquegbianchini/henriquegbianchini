@@ -1,36 +1,77 @@
+<div align="center">
+
+<img src="./assets/profile-banner.svg" alt="Henrique Bianchini — NOC, SOC, Infraestrutura de TI e Cybersecurity; estudos em agentes de IA" width="100%">
+
+[LinkedIn](https://www.linkedin.com/in/henriquegbianchini/) · [Projetos no GitHub](https://github.com/henriquegbianchini?tab=repositories)
+
+</div>
+
 # Henrique Bianchini
 
-**SOC | Segurança Cibernética | NOC | Automação com PowerShell**
+**Analista NOC/SOC | Infraestrutura de TI | Cybersecurity | Blue Team**
 
-Atuo em operações de **SOC** na 9NET, analisando alertas no **CYREBRO**, validando detecções e ações de bloqueio no **SentinelOne** e documentando evidências e encaminhamentos de incidentes. Também trabalho com monitoramento de infraestrutura em NOC.
+## Sobre
 
-## Segurança — SOC
+Atuo em operações de NOC e SOC na **9net IT Security**, com monitoramento de infraestrutura de TI, análise de alertas de segurança, investigação inicial de eventos suspeitos, ações de contenção e documentação técnica de incidentes.
 
-- **Triagem e análise:** avaliação de alertas, eventos e evidências de possíveis atividades suspeitas no CYREBRO.
-- **Validação e contenção:** verificação de detecções e bloqueios no SentinelOne, com ações de contenção quando necessárias.
-- **Documentação:** elaboração de relatórios técnicos de incidentes e avaliação da necessidade de escalonamento.
+Sou estudante de **Redes de Computadores no Senac São Paulo** e desenvolvo projetos pessoais relacionados à automação, administração de sistemas, segurança cibernética e desenvolvimento de agentes de inteligência artificial (AI Agents).
 
-## Infraestrutura — NOC
+## Atuação profissional
 
-Monitoramento de disponibilidade, desempenho e alertas de infraestrutura com **SolarWinds, Zabbix e Grafana**.
+### SOC | Security Operations Center
 
-## Projeto em destaque
+- Análise e triagem de alertas de segurança no **CYREBRO**, avaliando eventos, evidências e possíveis atividades suspeitas.
+- Investigação inicial de detecções no **SentinelOne**, verificando ameaças identificadas e o status das ações de bloqueio.
+- Validação de ações de contenção e execução de bloqueios quando necessário, conforme os procedimentos operacionais.
+- Avaliação da necessidade de escalonamento de incidentes para análise ou intervenção adicional.
+- Elaboração de relatórios técnicos de incidentes, documentando evidências, ações executadas e encaminhamentos.
+
+### NOC | Network Operations Center
+
+- Monitoramento de infraestrutura utilizando **SolarWinds, Zabbix e Grafana**.
+- Acompanhamento de alertas e indicadores de disponibilidade, desempenho e estabilidade dos ambientes monitorados.
+- Identificação e análise inicial de ocorrências operacionais, apoiando seu encaminhamento.
+
+## Tecnologias e ferramentas
+
+| Área | Tecnologias e conhecimentos |
+| --- | --- |
+| Cybersecurity e SOC | CYREBRO, SentinelOne, SIEM, EDR, Blue Team, análise de alertas e incidentes |
+| NOC e observabilidade | SolarWinds, Zabbix, Grafana |
+| Infraestrutura de TI | Redes de computadores, TCP/IP, Windows, Linux/Debian, DNS, VPN e firewall |
+| Automação e desenvolvimento | PowerShell, Bash, Git, GitHub, JSON, SQLite |
+| Agentes de IA — em estudo e laboratório | LLMs, Model Context Protocol (MCP), integração de ferramentas, orquestração de agentes e automação de tarefas |
+
+## Projetos e laboratório
 
 ### [Endpoint Provisioning Kit](https://github.com/henriquegbianchini/Endpoint_Provisioning_Kit)
 
-Projeto pessoal em **PowerShell** para validação, inventário, auditoria e preparação opcional de endpoints Windows.
+Projeto pessoal desenvolvido em **PowerShell** para validação, inventário, auditoria e preparação opcional de endpoints Windows.
 
-- **O que entrega:** inventário de hardware, verificações de sistema e configuração, auditoria de domínio/workgroup e relatórios técnicos.
-- **Como foi desenvolvido:** módulos PowerShell, configuração por JSON, integridade de instaladores via SHA-256 e autorização explícita para operações sensíveis.
-- **Como verificar:** documentação, capturas de execução simulada, relatórios de exemplo e testes estáticos no repositório.
+- Inventário de hardware e verificações de integridade e configuração do sistema.
+- Auditoria de domínio/workgroup e geração de evidências e relatórios técnicos.
+- Módulos PowerShell, configuração por JSON, verificação SHA-256 de instaladores e autorização explícita para operações sensíveis.
+- Documentação, capturas de execução simulada, relatórios de exemplo e testes estáticos disponíveis no repositório.
 
-As evidências públicas usam dados simulados de laboratório. O projeto não é apresentado como uma ferramenta de SOC nem como solução comprovada em produção.
+As evidências públicas utilizam dados simulados de laboratório. O projeto não é apresentado como ferramenta de SOC nem como solução comprovada em produção.
 
-## Formação e laboratório
+### Homelab | Infraestrutura e segurança
 
-Cursando **Redes de Computadores no Senac São Paulo**. Mantenho um laboratório pessoal com Linux/Debian e serviços de rede para aprofundar conhecimentos em administração de sistemas, segurança e controle de acesso.
+Laboratório pessoal baseado em Linux/Debian para estudos práticos de redes, administração de sistemas, DNS, VPN, firewall, controle de acesso e automação.
 
-## Links
+### AI Agents | Desenvolvimento e experimentação
 
-- [Projeto Endpoint Provisioning Kit](https://github.com/henriquegbianchini/Endpoint_Provisioning_Kit)
-- [LinkedIn](https://www.linkedin.com/in/henriquegbianchini/)
+Estudos e projetos pessoais voltados ao desenvolvimento de agentes de IA, integração de modelos de linguagem (LLMs), execução de ferramentas, MCP, orquestração, memória e persistência de dados, com atenção à segurança, permissões e validação das ações automatizadas.
+
+## Formação e desenvolvimento contínuo
+
+- **Redes de Computadores** — Senac São Paulo (cursando).
+- **Cybersecurity e Blue Team** — operações de SOC, análise de ameaças, investigação e resposta a incidentes.
+- **Infraestrutura e NOC** — redes, sistemas, observabilidade e automação.
+- **Desenvolvimento de agentes de IA** — LLMs, MCP, orquestração e segurança de agentes.
+
+Meu foco profissional está em NOC, SOC, infraestrutura de TI e segurança cibernética, conciliando experiência operacional com estudos em automação e desenvolvimento de agentes de IA.
+
+---
+
+**Contato profissional:** [LinkedIn](https://www.linkedin.com/in/henriquegbianchini/)
