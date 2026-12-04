@@ -14,7 +14,7 @@
 
 Atuo em operações de NOC e SOC na **9net IT Security**, com monitoramento de infraestrutura de TI, análise de alertas de segurança, investigação inicial de eventos suspeitos, ações de contenção e documentação técnica de incidentes.
 
-Sou estudante de **Redes de Computadores no Senac São Paulo** e desenvolvo projetos pessoais relacionados à automação, administração de sistemas, segurança cibernética e desenvolvimento de agentes de inteligência artificial (AI Agents).
+Sou estudante de **Redes de Computadores no Senac São Paulo** e desenvolvo projetos pessoais relacionados à automação, administração de sistemas e segurança cibernética. Além disso, estudo desenvolvimento de agentes de inteligência artificial (AI Agents), aplicando esses conhecimentos em projetos e laboratórios pessoais.
 
 ## Atuação profissional
 
@@ -61,14 +61,14 @@ Laboratório pessoal baseado em Linux/Debian para estudos práticos de redes, ad
 
 ### AI Agents | Desenvolvimento e experimentação
 
-Estudos e projetos pessoais voltados ao desenvolvimento de agentes de IA, integração de modelos de linguagem (LLMs), execução de ferramentas, MCP, orquestração, memória e persistência de dados, com atenção à segurança, permissões e validação das ações automatizadas.
+Estudos e projetos pessoais voltados ao desenvolvimento de agentes de IA, integração de modelos de linguagem (LLMs), execução de ferramentas, MCP, orquestração de agentes, memória, persistência de dados e automação de tarefas e processos.
 
 ## Formação e desenvolvimento contínuo
 
 - **Redes de Computadores** — Senac São Paulo (cursando).
 - **Cybersecurity e Blue Team** — operações de SOC, análise de ameaças, investigação e resposta a incidentes.
 - **Infraestrutura e NOC** — redes, sistemas, observabilidade e automação.
-- **Desenvolvimento de agentes de IA** — LLMs, MCP, orquestração e segurança de agentes.
+- **Desenvolvimento de agentes de IA** — LLMs, MCP, integração de ferramentas, orquestração de agentes e automação.
 
 Meu foco profissional está em NOC, SOC, infraestrutura de TI e segurança cibernética, conciliando experiência operacional com estudos em automação e desenvolvimento de agentes de IA.
 
