@@ -1,21 +1,27 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Henrique Bianchini | NOC, SOC, Infraestrutura de TI e Cybersecurity" width="100%">
+<img src="./assets/profile-banner.svg" alt="Henrique Bianchini | NOC/SOC, Cibersegurança, Infraestrutura de TI, Automação e Desenvolvimento de Agentes de IA" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_profissional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henriquegbianchini/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositórios-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/henriquegbianchini?tab=repositories)
 
-**Analista NOC/SOC · Infraestrutura de TI · Cybersecurity · Blue Team**
+**Analista NOC/SOC | Cibersegurança e Infraestrutura de TI | Automação e Desenvolvimento de Agentes de IA**
 
-*Redes de Computadores | Desenvolvimento de Agentes de IA*
+*Redes de Computadores — Senac São Paulo · Em formação*
 
 </div>
 
 ## Sobre mim
 
-Atuo em operações de **NOC e SOC na 9net IT Security**, com monitoramento de infraestrutura de TI, análise de alertas de segurança, investigação inicial de eventos suspeitos, ações de contenção e documentação técnica de incidentes.
+Atuo com operações de NOC e SOC na 9net IT Security, conectando monitoramento de infraestrutura de TI à análise de eventos de segurança, investigação inicial de ameaças e resposta a incidentes.
 
-Sou estudante de **Redes de Computadores no Senac São Paulo** e desenvolvo projetos pessoais em automação, administração de sistemas e segurança cibernética. Paralelamente, estudo **desenvolvimento de agentes de inteligência artificial (AI Agents)**, com aplicação prática em projetos e laboratórios.
+No SOC, realizo a triagem de alertas no CYREBRO, a validação de detecções no SentinelOne, ações de contenção conforme os procedimentos operacionais e a documentação e o escalonamento de incidentes. No NOC, utilizo SolarWinds, Zabbix e Grafana para acompanhar a disponibilidade, o desempenho e a estabilidade dos ambientes monitorados.
+
+Curso Redes de Computadores no Senac São Paulo e aplico o que aprendo em projetos pessoais de infraestrutura e automação. Um deles é o Endpoint Provisioning Kit, desenvolvido em PowerShell para validação, inventário e auditoria de endpoints Windows.
+
+Também estou direcionando meus estudos para o desenvolvimento de agentes de inteligência artificial. Concluí a etapa Fundamentals of Agents do Hugging Face Agents Course e sigo explorando modelos de linguagem (LLMs), integração de ferramentas, ReAct, MCP, RAG e orquestração de agentes em projetos pessoais.
+
+Meu objetivo é evoluir em cibersegurança e infraestrutura de TI, aplicando automação e inteligência artificial para desenvolver soluções úteis e ampliar minhas competências técnicas.
 
 ## Áreas de atuação profissional
 
@@ -25,7 +31,6 @@ Sou estudante de **Redes de Computadores no Senac São Paulo** e desenvolvo proj
 ![SentinelOne](https://img.shields.io/badge/SentinelOne-6B36C7?style=flat-square&logo=sentinelone&logoColor=white)
 ![SIEM](https://img.shields.io/badge/SIEM-152D47?style=flat-square)
 ![EDR](https://img.shields.io/badge/EDR-152D47?style=flat-square)
-![Blue Team](https://img.shields.io/badge/Blue_Team-1769AA?style=flat-square)
 
 - Análise e triagem de alertas de segurança no CYREBRO, avaliando eventos, evidências e possíveis atividades suspeitas.
 - Investigação inicial de detecções no SentinelOne e verificação das ações de bloqueio.
@@ -68,15 +73,24 @@ Sou estudante de **Redes de Computadores no Senac São Paulo** e desenvolvo proj
 
 **Área de estudos e experimentação em projetos pessoais.**
 
+**AI Agents Fundamentals — Hugging Face** · Dezembro de 2026
+
+Conclusão da primeira etapa (Fundamentals of Agents) do Hugging Face Agents Course.
+
 ![AI Agents](https://img.shields.io/badge/AI_Agents-6D28D9?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=flat-square)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-6D28D9?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-6D28D9?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
 ![Orchestration](https://img.shields.io/badge/Orquestração-6D28D9?style=flat-square)
 
 | Área de estudo | Aplicação prática |
 | :--- | :--- |
 | Modelos de linguagem (LLMs) | Integração e execução de modelos locais e remotos |
 | Model Context Protocol (MCP) | Conexão de agentes a ferramentas e fontes de dados |
+| Tool Calling e ReAct | Integração de ferramentas e ciclos de raciocínio, ação e observação |
+| RAG | Recuperação de informações para contextualização de agentes |
 | Orquestração de agentes | Coordenação de modelos, tarefas e ferramentas |
 | Memória e persistência | Organização de contexto e dados em SQLite |
 | Automação com IA | Execução de tarefas e processos em laboratório |
@@ -114,7 +128,7 @@ Experimentação com agentes de IA, modelos de linguagem, integração de ferram
 | Foco profissional | Desenvolvimento complementar |
 | :--- | :--- |
 | NOC e monitoramento de infraestrutura | Administração de sistemas e automação |
-| SOC, Cybersecurity e Blue Team | Desenvolvimento de agentes de IA |
+| SOC e segurança cibernética | Desenvolvimento de agentes de IA |
 
 ---
 
