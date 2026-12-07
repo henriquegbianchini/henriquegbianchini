@@ -1,39 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
-<title id="title">Henrique Bianchini — NOC, SOC, Infraestrutura de TI e Cybersecurity</title>
-<desc id="desc">Painel técnico com animações discretas de monitoramento e fluxo de eventos. Estudos em agentes de IA.</desc>
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1627"/><stop offset="1" stop-color="#142b3b"/></linearGradient>
- <linearGradient id="line" x2="1" y2="0"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8bb8cf" stroke-opacity=".08"/></pattern>
- <clipPath id="clip"><rect x="1" y="1" width="958" height="218" rx="18"/></clipPath>
-</defs>
-<style>
-@keyframes scan {0%{transform:translateX(-180px)}100%{transform:translateX(150px)}}
-@keyframes pulse {0%,100%{opacity:.25}50%{opacity:.9}}
-@keyframes dash {to{stroke-dashoffset:-64}}
-.scan{animation:scan 5s linear infinite}
-.pulse{animation:pulse 3s ease-in-out infinite}
-.flow{animation:dash 5s linear infinite}
-@media (prefers-reduced-motion:reduce){.scan,.pulse,.flow{animation:none}}
-</style>
-<g clip-path="url(#clip)">
-<rect width="960" height="220" fill="url(#bg)"/>
-<rect width="960" height="220" fill="url(#grid)"/>
-<path d="M0 215H960" stroke="#38bdf8" stroke-opacity=".6" stroke-width="3"/>
-<text x="36" y="38" fill="#7dd3fc" font-family="monospace" font-size="13" letter-spacing="2">INFRASTRUCTURE / SECURITY / AUTOMATION</text>
-<text x="36" y="91" fill="#f1f5f9" font-family="Arial,sans-serif" font-size="42" font-weight="700">Henrique Bianchini</text>
-<text x="38" y="126" fill="#a5e3ff" font-family="Arial,sans-serif" font-size="20" font-weight="600">NOC · SOC · Infraestrutura de TI · Cybersecurity</text>
-<text x="38" y="155" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="16">Redes de Computadores | Estudos em Agentes de IA</text>
-<path d="M38 181H610" stroke="#416279"/>
-<rect x="38" y="180" width="125" height="2" fill="url(#line)" class="scan"/>
-<circle cx="45" cy="198" r="4" fill="#5eead4"/><text x="57" y="202" font-family="monospace" font-size="11" fill="#b8d0df">MONITORAMENTO · ANÁLISE · APRENDIZADO CONTÍNUO</text>
-<g transform="translate(765 110)" fill="none">
-<circle r="84" stroke="#244d64"/><circle r="60" stroke="#244d64"/><circle r="36" stroke="#244d64"/>
-<circle r="70" stroke="#38bdf8" stroke-dasharray="4 12" stroke-width="2" class="flow"/>
-<path d="M-80 0H80M0 -80V80M-56 -56L56 56M-56 56L56 -56" stroke="#25495e"/>
-<path d="M-70 12h25l13 -24 17 39 19 -62 17 42 14 -15h39" stroke="#5eead4" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="53" cy="-49" r="8" stroke="#38bdf8" stroke-width="2" class="pulse"/><circle cx="53" cy="-49" r="3" fill="#38bdf8"/>
-<circle cx="-42" cy="45" r="7" stroke="#5eead4" class="pulse"/><circle cx="-42" cy="45" r="3" fill="#5eead4"/>
-</g>
-</g><rect x="1" y="1" width="958" height="218" rx="18" fill="none" stroke="#36556b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396" role="img" aria-labelledby="title desc">
+  <title id="title">Henrique Bianchini — NOC/SOC, Cibersegurança, Infraestrutura, Automação e Agentes de IA</title>
+  <desc id="desc">Banner profissional azul-marinho, ciano e violeta, com rede de nós, trilhas técnicas e tipografia limpa.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07141f"/><stop offset=".55" stop-color="#111e35"/><stop offset="1" stop-color="#1c1738"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#56e5dc"/><stop offset=".52" stop-color="#74b8ff"/><stop offset="1" stop-color="#b18af9"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#6947bd" stop-opacity=".31"/><stop offset="1" stop-color="#6947bd" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2"><stop stop-color="#31bfc6" stop-opacity=".16"/><stop offset="1" stop-color="#31bfc6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#aac4dd" stroke-opacity=".07" stroke-width="1"/></pattern>
+    <style>
+      @keyframes trace { to { stroke-dashoffset: -36; } }
+      @keyframes signal { 0%,100% {opacity:.45} 50% {opacity:1} }
+      .trace {animation:trace 6s linear infinite}
+      .signal {animation:signal 3.8s ease-in-out infinite}
+      @media (prefers-reduced-motion:reduce) {.trace,.signal{animation:none}}
+    </style>
+  </defs>
+  <rect width="1584" height="396" fill="url(#background)"/>
+  <rect width="1584" height="396" fill="url(#grid)"/>
+  <ellipse cx="1266" cy="196" rx="435" ry="340" fill="url(#glow)"/>
+  <ellipse cx="100" cy="245" rx="500" ry="280" fill="url(#glow2)"/>
+  <path d="M0 2H1584" stroke="url(#accent)" stroke-width="4"/>
+  <path d="M0 394H1584" stroke="#7d9cbe" stroke-opacity=".32" stroke-width="2"/>
+  <!-- Left-side graphic is intentionally quiet: LinkedIn places the profile photo here. -->
+  <g fill="none" stroke="#4acccf" stroke-opacity=".24" stroke-width="1.5">
+    <path d="M0 83H70L98 111H210L246 147H318"/>
+    <path d="M0 110H49L76 137H141L178 174H282"/>
+    <path d="M0 295H70L102 263H220L252 231H318"/>
+    <path d="M158 0V57L190 89H259L301 131"/>
+    <path d="M320 196H274L250 220H165L141 244H58L0 302"/>
+  </g>
+  <g fill="#78e7e0" fill-opacity=".75"><circle cx="98" cy="111" r="3.5"/><circle cx="246" cy="147" r="4"/><circle cx="252" cy="231" r="3.5"/><circle cx="190" cy="89" r="3"/><circle cx="141" cy="244" r="3"/></g>
+  <path d="M360 66V330" stroke="#54728a" stroke-opacity=".35"/>
+  <rect x="358" y="104" width="4" height="102" rx="2" fill="url(#accent)"/>
+  <!-- Main content, entirely inside the safe image zone of both profiles. -->
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="399" y="91" font-size="16" font-weight="600" letter-spacing="2.1" fill="#6de4dc">TECNOLOGIA  /  OPERAÇÕES  /  DESENVOLVIMENTO</text>
+    <text x="395" y="162" font-size="60" font-weight="700" letter-spacing="-1.6" fill="#f2f6fd">Henrique Bianchini</text>
+    <text x="399" y="211" font-size="27" font-weight="600" fill="#b9dcff">NOC/SOC · Cibersegurança · Infraestrutura de TI</text>
+    <text x="399" y="251" font-size="26" font-weight="500" fill="#ddd5fa">Automação · Desenvolvimento de Agentes de IA</text>
+    <rect x="399" y="280" width="656" height="2" rx="1" fill="url(#accent)" opacity=".75"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="14" fill="#9bb6cf" letter-spacing=".5">
+    <circle cx="406" cy="310" r="4" fill="#5de5cd" class="signal"/>
+    <text x="421" y="315">MONITORAMENTO</text><text x="561" y="315" fill="#638398">/</text>
+    <text x="581" y="315">ANÁLISE</text><text x="651" y="315" fill="#638398">/</text>
+    <text x="671" y="315">APRENDIZADO CONTÍNUO</text>
+  </g>
+  <!-- Graph of signals: operations, systems and connected agents. -->
+  <g transform="translate(1348 198)" fill="none">
+    <circle r="131" stroke="#849ec7" stroke-opacity=".15"/>
+    <circle r="104" stroke="#6b9bca" stroke-opacity=".22"/>
+    <circle r="79" stroke="#b495fb" stroke-opacity=".25"/>
+    <circle r="118" stroke="#9a8df4" stroke-width="2" stroke-opacity=".55" stroke-dasharray="4 14" class="trace"/>
+    <path d="M-133 0H133 M0 -133V133 M-94 -94L94 94 M-94 94L94 -94" stroke="#8c9ac0" stroke-opacity=".10"/>
+    <g stroke-width="1.8" stroke="#7da8e9" stroke-opacity=".75">
+      <path d="M-109 -47L-42 -81 47 -69 103 1 42 78 -53 72 -109 -47Z"/>
+      <path d="M-109 -47L0 0 47 -69 M-42 -81L0 0 103 1 M-53 72L0 0 42 78"/>
+    </g>
+    <g stroke="#16243b" stroke-width="3">
+      <circle cx="-109" cy="-47" r="8" fill="#64ded7"/><circle cx="-42" cy="-81" r="6" fill="#8bbcff"/><circle cx="47" cy="-69" r="9" fill="#bb9aff"/>
+      <circle cx="103" cy="1" r="7" fill="#8bbcff"/><circle cx="42" cy="78" r="8" fill="#bb9aff"/><circle cx="-53" cy="72" r="6" fill="#64ded7"/>
+    </g>
+    <circle r="40" stroke="#8dbcfb" stroke-opacity=".58"/>
+    <circle r="27" fill="#142b46" stroke="#6de4dc" stroke-width="2.5"/>
+    <path d="M-16 0H-8L-3 -11 5 11 11 -4 16 0" stroke="#8efbeb" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="47" cy="-69" r="17" stroke="#b18af9" stroke-opacity=".65" class="signal"/>
+    <circle cx="-109" cy="-47" r="16" stroke="#64ded7" stroke-opacity=".65" class="signal"/>
+  </g>
 </svg>
